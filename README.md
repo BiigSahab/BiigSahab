@@ -1,11 +1,16 @@
-# Hi there 
+<p align="center"><img src="banner.svg" alt="Pixel art night scene: Hi, I'm BiigSahab" width="100%"></p>
 
-I'm a student who likes learning by building things, breaking them, and figuring out why.
+### 🎮 Player profile
+```text
+CLASS    Student
+QUEST    Learn by building things
+PARTY    Open to collaborators
+```
 
-###  Right now
-- Studying, experimenting and picking up new skills
-- Turning what I learn into small projects
-- Open to feedback and collaboration
+### 🗺️ Current quests
+- [x] Make a pixel art profile
+- [ ] Turn what I learn into small projects
+- [ ] Break things and figure out why
 
-### Say hello
+### 💬 Say hello
 Open an issue or start a discussion on any of my repos.
