@@ -1,9 +1,11 @@
-Hey there! I'm Ammar—part-time coder, full-time coffee-fueled dreamer ☕.
+# Hi there 
 
--🏎️ Future F1 Data Wizard: Hoping to turn raw numbers into race wins. My simulations? They’d put a pit crew to shame... almost.
+I'm a student who likes learning by building things, breaking them, and figuring out why.
 
--⚽ Football Fanatic: Collaborating on the pitch, but debugging my passes IRL.
+###  Right now
+- Studying, experimenting and picking up new skills
+- Turning what I learn into small projects
+- Open to feedback and collaboration
 
--✈️ Pilot at Heart: Grounded but still navigating life’s turbulence.
-
--Fun fact: My code runs best at midnight—just like my caffeine addiction and ChatGPT conversations. 🌙
+### Say hello
+Open an issue or start a discussion on any of my repos.
