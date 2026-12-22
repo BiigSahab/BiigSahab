@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg" alt="Pixel art night scene: Hi, I'm BiigSahab" width="100%"></p>
+<p align="center"><img src="banner.gif" alt="Pixel art night scene: Hi, I'm BiigSahab" width="100%"></p>
 
 ### 🎮 Player profile
 ```text
